@@ -1,0 +1,46 @@
+{
+    "i": {
+        "love": 1.0
+    },
+    "love": {
+        "python": 0.4,
+        "programming": 0.4,
+        "learning": 0.2
+    },
+    "python": {
+        "i": 0.2857142857142857,
+        "is": 0.7142857142857143
+    },
+    "programming": {
+        "i": 0.25,
+        "is": 0.5,
+        "python": 0.25
+    },
+    "learning": {
+        "python": 1.0
+    },
+    "is": {
+        "easy": 0.2857142857142857,
+        "powerful": 0.14285714285714285,
+        "useful": 0.2857142857142857,
+        "interesting": 0.2857142857142857
+    },
+    "easy": {
+        "python": 0.5,
+        "to": 0.5
+    },
+    "powerful": {
+        "python": 1.0
+    },
+    "useful": {
+        "programming": 0.5,
+        "learning": 0.5
+    },
+    "interesting": {
+        "programming": 0.5,
+        "i": 0.5
+    },
+    "to": {
+        "learn": 1.0
+    }
+}
